@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full-Stack Developer · SaaS, Streaming & Android TV</title>
+  <meta name="description" content="Full-stack developer building secure multi-tenant SaaS, media streaming and native Android TV products. Case studies for sysappescola, nossaflix and snes-retro-tv." />
+  <meta name="theme-color" content="#f3eee3" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://carlosantoliv.github.io/" />
+  <meta name="author" content="Carlos Antoliv Dev" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://carlosantoliv.github.io/" />
+  <meta property="og:title" content="Full-Stack Developer · SaaS, Streaming & Android TV" />
+  <meta property="og:description" content="Secure multi-tenant SaaS, media streaming and native Android TV. Three end-to-end case studies." />
+  <meta property="og:image" content="https://carlosantoliv.github.io/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Carlos Antoliv Dev — full-stack developer portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Full-Stack Developer · SaaS, Streaming & Android TV" />
+  <meta name="twitter:description" content="Secure multi-tenant SaaS, media streaming and native Android TV. Three end-to-end case studies." />
+  <meta name="twitter:image" content="https://carlosantoliv.github.io/assets/og-cover.png" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        document.documentElement.setAttribute("data-theme", saved === "dark" ? "dark" : "light");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Carlos Antoliv Dev",
+    "jobTitle": "Full-Stack Developer",
+    "url": "https://carlosantoliv.github.io/",
+    "image": "https://carlosantoliv.github.io/assets/og-cover.png",
+    "email": "mailto:carlosantolivdev@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/carlosantoliv/",
+      "https://github.com/carlosantoliv"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São João de Meriti",
+      "addressRegion": "Rio de Janeiro",
+      "addressCountry": "BR"
+    },
+    "knowsAbout": ["NestJS", "React", "TypeScript", "PostgreSQL", "Kotlin", "Android TV", "NDK", "Streaming"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span id="brandName">Carlos Antoliv Dev</span>
+      </a>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#market" data-i18n="navMarket">Market fit</a>
+        <a href="#stack" data-i18n="navStack">Stack</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+          </svg>
+        </button>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="status-pill"><span class="status-dot" aria-hidden="true"></span><span id="heroStatus"></span></p>
+          <p class="eyebrow" id="heroEyebrow"></p>
+          <h1 id="heroTitle"></h1>
+          <p class="lede" id="heroLede"></p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#work" id="ctaWork"></a>
+            <a class="btn btn-ghost" href="#contact" id="ctaContact"></a>
+          </div>
+          <ul class="hero-stats" id="heroStats"></ul>
+        </div>
+        <aside class="hero-visual" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-bar">
+              <span class="code-bar-mark" aria-hidden="true"></span>
+              <em>profile.ts</em>
+            </div>
+<pre class="code-body"><code><span class="tok-key">const</span> <span class="tok-var">developer</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">role</span><span class="tok-punc">:</span> <span class="tok-str">"Full-stack Developer"</span><span class="tok-punc">,</span>
+  <span class="tok-prop">focus</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"SaaS"</span><span class="tok-punc">,</span> <span class="tok-str">"Streaming"</span><span class="tok-punc">,</span> <span class="tok-str">"Android TV"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-prop">stack</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"TypeScript"</span><span class="tok-punc">,</span> <span class="tok-str">"React"</span><span class="tok-punc">,</span>
+          <span class="tok-str">"NestJS"</span><span class="tok-punc">,</span> <span class="tok-str">"Kotlin"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-prop">values</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"security"</span><span class="tok-punc">,</span> <span class="tok-str">"performance"</span><span class="tok-punc">,</span> <span class="tok-str">"clarity"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-prop">status</span><span class="tok-punc">:</span> <span class="tok-str">"open to work"</span><span class="tok-punc">,</span>
+<span class="tok-punc">}</span><span class="tok-punc">;</span>
+
+<span class="tok-key">export default</span> <span class="tok-var">developer</span><span class="tok-punc">;</span></code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="market">
+      <div class="wrap">
+        <p class="kicker" id="marketKicker"></p>
+        <h2 id="marketTitle"></h2>
+        <p class="section-lede" id="marketLede"></p>
+        <div class="grid market-grid" id="marketGrid"></div>
+        <p class="sources-label" id="sourcesLabel"></p>
+        <ul class="sources" id="sources"></ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="work">
+      <div class="wrap">
+        <p class="kicker" id="workKicker"></p>
+        <h2 id="workTitle"></h2>
+        <p class="section-lede" id="workLede"></p>
+        <div class="cases" id="cases"></div>
+        <p class="confidential" id="confidential"></p>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="wrap">
+        <p class="kicker" id="stackKicker"></p>
+        <h2 id="stackTitle"></h2>
+        <p class="section-lede" id="stackLede"></p>
+        <div class="grid stack-grid" id="stackGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <p class="kicker" id="aboutKicker"></p>
+          <h2 id="aboutTitle"></h2>
+          <p id="aboutBody"></p>
+        </div>
+        <ul class="principles" id="principles"></ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <p class="kicker" id="contactKicker"></p>
+          <h2 id="contactTitle"></h2>
+          <p class="section-lede" id="contactLede"></p>
+          <div class="contact-links" id="contactLinks"></div>
+          <div class="contact-actions">
+            <a class="btn btn-ghost" id="downloadPdf" href="assets/Carlos-Antoliv-Dev-Portfolio.pdf" download></a>
+            <button class="btn btn-ghost" id="copyEmail" type="button"></button>
+            <button class="btn btn-ghost" id="printPage" type="button"></button>
+            <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p id="footerText"></p>
+      <p id="footerMeta"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
